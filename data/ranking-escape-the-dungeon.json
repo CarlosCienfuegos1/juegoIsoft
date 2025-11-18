@@ -1,0 +1,11 @@
+[ {
+  "playerId" : "usr_999",
+  "playerName" : "zoro",
+  "score" : 5000,
+  "totalDeaths" : 1
+}, {
+  "playerId" : "usr_101",
+  "playerName" : "Crash",
+  "score" : 2500,
+  "totalDeaths" : 3
+} ]
